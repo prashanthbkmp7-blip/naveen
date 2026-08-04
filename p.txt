@@ -1,6 +1,8 @@
 <html>
 <body>
 <tittle>git version 1</tittle>
-
+<head>
+	<h1>welcome to git </h1>
+</head>
 </body>
 </html>
